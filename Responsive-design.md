@@ -8,7 +8,7 @@ to bottom of CSS, making sure ID numbers _#### match original elements above
 
 ```css
 @media (orientation: portrait) {
-#div_simulation_3_frame_1154 {
+#div_simulation_3_frame {
 width: 620px;
 height: 940px;
 }
