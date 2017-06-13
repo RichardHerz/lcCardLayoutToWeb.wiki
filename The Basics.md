@@ -1,3 +1,7 @@
+This project is being built with the free, open-source, Community Edition of LiveCode. Get it at www.LiveCode.org.
+
+You need to use the LiveCode IDE, version 8 or higher, in order to use this software.
+
 Three LiveCode stacks are used together: (1) a regular LiveCode stack "lcCardLayoutToWeb.livecode", (2) a script-only stack "lcCardLayoutToWeb-EXPORT.livecodescript" and (3) a script-only stack "lcCardLayoutToWeb-IMPORT.livecodescript"
 
 Open stack (1) first in the LiveCode IDE. When stack (1) in the distribution is opened, its openStack command places stacks (2) and (3) in use.  
