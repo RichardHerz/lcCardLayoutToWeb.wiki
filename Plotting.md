@@ -1,3 +1,7 @@
+I have been using the flot.js library to plot data. This requires adding an empty group in the LiveCode card layout. This empty group will be exported as an empty HTML div element into which flot.js will display the plot.
+
+Here are ways to add an empty group to the LiveCode card layout.
+
 BEST WAY: Add one button the size of the group and add the word "lcCardLayoutToWeb" to the button name, 
 then select and group the button and name the group. When saved to web, the button will not appear in the output. 
 
