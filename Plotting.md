@@ -1,4 +1,4 @@
-I have been using the flot.js library to plot data. This requires adding an empty group in the LiveCode card layout. This empty group will be exported as an empty HTML div element into which flot.js will display the plot.
+I have been using the flot.js library and Javascript to plot data in web pages. This requires adding an empty group in the LiveCode card layout. This empty group will be exported as an empty HTML div element into which flot.js will display the plot.
 
 Here are ways to add an empty group to the LiveCode card layout.
 
