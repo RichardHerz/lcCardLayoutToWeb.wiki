@@ -12,7 +12,7 @@ to bottom of CSS, making sure ID numbers _#### match original elements above
 width: 620px;
 height: 940px;
 }
-'''
+```
 
 I ADDED LIGHT BLUE VERTICAL LINE TO PAGE AT 640px AS MOBILE LAYOUT GUIDE
 
