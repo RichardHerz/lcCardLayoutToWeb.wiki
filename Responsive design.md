@@ -6,11 +6,11 @@ For responsive web page, to rearrange some groups/divisions for smaller screens,
 to bottom of CSS, making sure ID numbers _#### match original elements above
 (and found max-width: didn't work with this script):
 
-@media (orientation: portrait) {
+```@media (orientation: portrait) {
 #div_simulation_3_frame_1154 {
 width: 620px;
 height: 940px;
-}
+}```
 
 I ADDED LIGHT BLUE VERTICAL LINE TO PAGE AT 640px AS MOBILE LAYOUT GUIDE
 
