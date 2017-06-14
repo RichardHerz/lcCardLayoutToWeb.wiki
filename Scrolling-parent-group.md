@@ -1,8 +1,8 @@
 _**Under Construction**_
 
-We want to place all LC controls in a scrolling parent group so that web pages larger than one screen can be designed.
+We want to place all LC controls in a scrolling parent group so that web pages larger than one development screen can be designed.
 
-From experiments with the current simulation frame group, we see that the scrollbars thumbs only appear when the controls in the group lie outside the rect of the group, and NOT when the controls lie outside the current LC window size. 
+From experiments with the current simulation frame group, we see that the scrollbars thumbs only appear when the controls in the group lie outside the rect of the GROUP, and NOT when the controls lie outside the current LC window. 
 
 The current simulation frame group in the robo test card appear to have their location locked >> CHECK THIS ON EXPORT & IMPORT
 
