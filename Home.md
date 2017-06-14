@@ -1,8 +1,8 @@
 Welcome to the lcCardLayoutToWeb wiki!
 
-This project is being built with the free, open-source, Community Edition of LiveCode. Get it at www.LiveCode.org.
+Drag and drop web page design!
 
-Contributors are welcome. You need to use the LiveCode IDE, version 8 or higher, in order to use this software.
+This project is being built with the free, open-source, Community Edition of LiveCode. Get it at www.LiveCode.org. You need to use the LiveCode IDE, version 8 or higher, in order to use this software.
 
 Each LiveCode control is referenced in CSS by id only, thus cascading is limited. LiveCode controls include groups, standard buttons, menu buttons, checkboxes, radio buttons, locked fields, unlocked fields, and sliders (range inputs). 
 
