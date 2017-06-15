@@ -22,5 +22,5 @@ These are instructions how to design web pages that are longer than the layout c
 
 9. _**Before you export**_ this layout, scroll the parent group to the top (scroll value of 0). During export, the locations of controls are set in the CSS file to their current locations on the layout card.
 
-10, A special property - LCvScrollbar - is written to the CSS file for the parent group and any other controls with a vScrollbar. On import of the exported page, this special property will set the vScrollbar of the parent group to true. 
+10. A special property - LCvScrollbar - is written to the CSS file for the parent group and any other controls with a vScrollbar. On import of the exported page, this special property will set the vScrollbar of the parent group to true. 
 
