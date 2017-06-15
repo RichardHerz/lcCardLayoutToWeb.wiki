@@ -8,7 +8,7 @@ These are instructions how to design web pages that are longer than the layout c
 
 2. With "Select Group" turned off in the toolbar, double-click a control in the parent group to open the properties palette of the parent group. Edit the properties of this parent group and check the box for vertical scrollbars (set the vScrollbar of the group to true). 
 
-3. In the properties palette of the parent group, , edit the height of the group so that its bottom edge is at or slightly above above the bottom of the layout card.
+3. In the properties palette of the parent group, edit the height of the group so that its bottom edge is at or slightly above above the bottom of the layout card.
 
 4. Still in the properties palette of the parent group, lock the location of the parent group (set the lockloc property of the group to true). 
 
