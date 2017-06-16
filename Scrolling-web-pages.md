@@ -6,7 +6,7 @@ These are instructions how to design web pages that are longer than the layout c
 
 1. With controls for the top of the web page laid out, select all of those controls and group them. Usually you will not group them with the development controls. 
 
-2. With "Select Group" turned off in the toolbar, double-click a control in the parent group to open the properties palette of the parent group. Edit the properties of this parent group and check the box for vertical scrollbars (set the vScrollbar of the group to true). 
+2. With "Select Group" turned off in the toolbar, double-click a control in the parent group to open the properties palette of the parent group. Edit the properties of this parent group and check the box for vertical scrollbars (set the vScrollbar of the group to true). Also UNcheck the showBorder box. The group's scrollbar will still show in LiveCode but not in the web page.
 
 3. In the properties palette of the parent group, edit the height of the group so that its bottom edge is at or slightly above above the bottom of the layout card. Alternatively, you can select the group and drag a bottom corner to do this.
 
