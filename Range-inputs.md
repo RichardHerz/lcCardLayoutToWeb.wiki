@@ -1,8 +1,8 @@
 HTML range inputs = LiveCode scrollbar with style = scale 
 
-In HTML the "min" value must always be less than the "max value. The relative orientation of the "min" and "max" values can be changed by CSS transform rotation in the CSS file. 
+In HTML the "min" value must always be less than the "max value. The relative orientation of the "min" and "max" values on the rendered web page can be changed by CSS transform rotation in the CSS file. 
 
-In LC, the startValue may be less than or greater than the endValue. The startValue is always on the left of horizontal scales and on the top of vertical scales. The relative orientation of the min and max values can be changed by whether startValue is > or < the endValue.
+In LC, the startValue may be less than or greater than the endValue. The startValue is always on the left of horizontal scales and on the top of vertical scales. The relative orientation of the min and max values on the LC card can be changed by whether startValue is > or < the endValue.
 
 1) Horizontal ranges with min value on left, max on right 
 
