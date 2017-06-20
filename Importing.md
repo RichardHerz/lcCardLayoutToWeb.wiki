@@ -1,4 +1,4 @@
-The import feature of this project is meant to import web pages that have previously been exported by this project.
+The import feature of this project is meant to import web pages that have previously been exported by this project. It will not handle arbitrary web pages.
 
 Why import? After getting a web page running, you may wish to change the layout by moving, adding or deleting controls. This is convenient to do in the LiveCode IDE of the project.
 
