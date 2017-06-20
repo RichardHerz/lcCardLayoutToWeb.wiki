@@ -12,24 +12,24 @@ Here are the four cases:
 
 **CASE 1.** Horizontal ranges with min value on left, max on right 
 
-* You create these in LC with startValue < endValue (default)
+* You create these in the LC project with startValue < endValue (default)
 
-* The project creates these in HTML with min < max and no transform rotation.
+* The project exports these to HTML with min < max and no transform rotation.
 
 **CASE 2.** Horizontal ranges with max value on left, min on right
 
-* You create these in LC with startValue > endValue
+* You create these in the LC project with startValue > endValue
 
-* The project creates these in HTML with min < max and 180-degree css transform rotation.
+* The project exports these to HTML with min < max and 180-degree CSS transform rotation.
 
 **CASE 3.** Vertical ranges with min value on bottom, max on top
 
-* You create these in LC by making width < height and startValue > endValue
+* You create these in the LC project by making width < height and startValue > endValue
 
-* The project creates these in HTML with min < max and 270-degree css transform rotation
+* The project exports these to HTML with min < max and 270-degree CSS transform rotation
 
 **CASE 4.** Vertical ranges with min value on top, max on bottom
 
-* You create these in LC by making width < height, and startValue < endValue (default)
+* You create these in the LC project by making width < height, and startValue < endValue (default)
 
-* The project creates these in HTML with min < max and 90-degree css transform rotation
+* The project exports these to HTML with min < max and 90-degree CSS transform rotation
