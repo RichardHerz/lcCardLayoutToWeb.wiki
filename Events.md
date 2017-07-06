@@ -1,1 +1,11 @@
-Currently, the only HTML events that are handled are (a) onchange for checkbox, radio, unlocked field (b) oninput for scrollbar, (c) onclick for standard button. But could see, e.g., using ondrag for scrollbar and mouseup for standard button. Maybe have an array of event names to check on import and export? See array I use on export for CSS-LC control properties.
+After a card has been exported to HTML, the user may edit the HTML to add events and associated Javascript function calls. On subsequent import into the LiveCode project, these events and function calls are saved as custom properties whose names start with "event_". Then on later export, the HTML will have retained the events and function calls. 
+ 
+The HTML events currently listed in the constant kEventList in the IMPORT script-only stack: 
+* onchange
+* oninput
+* onclick
+* ondrag
+* onmouseup 
+
+Other event names can be added to this list in the IMPORT script. 
+
