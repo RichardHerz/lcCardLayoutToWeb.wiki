@@ -8,6 +8,4 @@ The import process here preserves those Javascript references.
 
 When you click the import button, you will be asked to select one HTML file and one CSS file. 
 
-A limitation in the current state of the project is that no actual Javascript code other than event function references can be located in the body tag of the HTML file. Javascript code can be located in the header tag of the HTML file. We recommend that Javascipt code should be located in external .js files that are referenced in the HTML page header. 
-
-Another limitation is that not all HTML events are handled on import. The only events currently handled are (a) onchange for checkbox, radio, unlocked field (b) oninput for scrollbar, (c) onclick for standard button. 
+A limitation in the current state of the projec is that not all HTML events are handled on import. See the Events page for the current list. 
