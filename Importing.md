@@ -4,7 +4,7 @@ Why import? After getting a web page running, you may wish to change the layout 
 
 In the process of getting the web page running, you may have added references to Javascript files and Javascript functions to handle events such as button clicks.
 
-The import process here preserves those Javascript references. 
+The import process here preserves those Javascript references. It will also preserve comments and script tags added to the HTML body text.
 
 When you click the import button, you will be asked to select one HTML file and one CSS file. 
 
