@@ -10,7 +10,7 @@ When you click the import button, you will be asked to select one HTML file and 
 
 **LIMITATIONS**
 
-* HTML events - not all HTML events are handled on import. See the Events page for the current list. 
+* HTML events - not all HTML events are handled on import. See the Events page for the current list. This list can be extended by editing the list of events handled in the IMPORT script.
 
 * Web links - for web links (anchor tags), only the href attribute is preserve, not others such as target.
 
