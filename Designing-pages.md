@@ -16,6 +16,12 @@ Locked fields will become paragraph (p) tags when exported to the web page. When
 
 Unlocked fields will become input fields when exported to the web page. When you add these fields to the LiveCode card, in most cases you will want to **check showBorder** and UNcheck showFocusBorder properties. 
 
+**Images** 
+
+Add a LiveCode image control and add a link to an image file on disk. The recommended place for the file is in an images folder at the level of the HTML index.html file. 
+
+Do not import the image file into the LC stack. This link will be a full path reference to the file. After you export to HTML, you will want to make this a relative reference to, e.g., src="images/myImage.png"
+
 **HTML canvas elements** 
 
 Represent HTML canvas elements with a button whose name starts with CANVAS. 
