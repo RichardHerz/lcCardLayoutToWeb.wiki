@@ -15,3 +15,8 @@ Locked fields will become paragraph (p) tags when exported to the web page. When
 **Unlocked Fields**
 
 Unlocked fields will become input fields when exported to the web page. When you add these fields to the LiveCode card, in most cases you will want to **check showBorder** and UNcheck showFocusBorder properties. 
+
+**HTML canvas elements** 
+
+Represent HTML canvas elements with a button whose name starts with CANVAS. 
+
