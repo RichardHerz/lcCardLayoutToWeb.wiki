@@ -22,7 +22,14 @@ Add a LiveCode image control and add a link to an image file on disk. The recomm
 
 Do not import the image file into the LC stack. This link will be a full path reference to the file. After you export to HTML, you will want to make this a relative reference to, e.g., src="images/myImage.png"
 
+On subsequent import, you may need to re-edit the image file referenc.
+
 **HTML canvas elements** 
 
 Represent HTML canvas elements with a button whose name starts with CANVAS. 
+
+**Links** 
+
+On export and import, only the href attribute of the anchor tag will be preserved, and not the target attribute. 
+
 
