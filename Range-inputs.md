@@ -16,13 +16,15 @@ The event attributes to use depend on the browser. Oninput works to display valu
 
 _**SLIDER POSTION**_
 
-On Windows IE, there is a tooltip displayed during dragging but I haven't seen it show the correct value. To get rid of it, add the code below to the CSS file. Even when made invisible, the tooltip takes up space and moves the actual slider down, so need to set slider so it shows well on all platforms - OR - add special -ms- height in CSS. Here's the CSS code to get rid of tooltip:
+On Windows IE, there is a tooltip displayed during dragging but I haven't seen it show the correct value. To get rid of it, add the code below to the CSS file. Apparently anywhere in the file is OK:
 
 ```css
 ::-ms-tooltip {
   display: none;
 }
 ```
+
+Even when made invisible, the tooltip takes up space and moves the actual slider down, so need to set slider so it shows well on all platforms - OR - add special -ms- height in CSS.
 
 _**SLIDER CASES**_ 
 
