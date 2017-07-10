@@ -1,4 +1,4 @@
-_**RANGE SLIDER**
+_**RANGE SLIDER**_
 
 HTML range inputs = LiveCode scrollbar with style = scale 
 
