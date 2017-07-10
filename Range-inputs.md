@@ -12,7 +12,7 @@ Note that LC pageInc is not the same as HTML step attribute value. In LC, pageIn
 
 _**SLIDER EVENTS**_ 
 
-The event attributes to use depend on the browser. Oninput works to display value in display field when dragging slider thumb except on Windows Internet Explorer (haven't tested newest Win browser yet), where onchange works. The solution is to add both events in the html.
+The event attributes to use depend on the browser. Oninput works to display value in display field when dragging slider thumb except on Windows Internet Explorer (haven't tested newest Win browser yet), where onchange works. One solution is to add both events in the html.
 
 _**SLIDER POSTION**_
 
