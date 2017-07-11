@@ -16,7 +16,7 @@ The event attributes to use depend on the browser. Oninput works to display valu
 
 _**SLIDER POSTION**_
 
-On Windows IE, there is a tooltip displayed during dragging but I haven't seen it show the correct value. To get rid of it, add the code below to the CSS file. Apparently anywhere in the file is OK:
+On Windows Internet Explorer (IE) browser, there is a default tooltip displayed during dragging but I haven't seen it show the correct value. To get rid of it, the code below is added automatically to the CSS file:
 
 ```css
 ::-ms-tooltip {
@@ -24,7 +24,7 @@ On Windows IE, there is a tooltip displayed during dragging but I haven't seen i
 }
 ```
 
-Even when made invisible, the tooltip takes up space and moves the actual slider down, so need to set slider so it shows well on all platforms - OR - add special -ms- height in CSS.
+Apparently, any position in the CSS file is OK. Even when made invisible, the tooltip takes up space and moves the actual slider down, so need to set slider so it shows well on all platforms - OR - add special -ms- height in CSS.
 
 _**SLIDER CASES**_ 
 
