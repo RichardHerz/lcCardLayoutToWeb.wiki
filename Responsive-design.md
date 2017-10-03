@@ -2,8 +2,7 @@ _**First**_, read the section "Mobile vs. Desktop Browser Views" on the wiki pag
 
 Responsive design means that you detect device sizes or orientations and change element properties to improve the user's experience.
 
-For responsive design, to change CSS properties of elements, add an @media example like this 
-to the bottom of CSS:
+For responsive design, to change CSS properties of elements, add an @media section to the bottom of the CSS file. For example,
 
 
 ```css
