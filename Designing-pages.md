@@ -4,7 +4,7 @@ Here are some things to think about
 
 This project can be used to design simulations which will be embedded in web pages or to design full web pages. Embedded simulations is the primary use. In an embedded simulation, all elements should be contained inside of an outer group, which I refer to in my work as a simulation frame, and which will be exported as an html div element. In the CSS file, the CSS position property for this div element should be changed from absolute to relative.
 
-** Mobile vs. Desktop Browser Views**
+**Mobile vs. Desktop Browser Views**
 
 LiveCode is a desktop application, so card layouts designed in this project look good in desktop web browsers. Mobile browsers are a different story. There are several factors that you need to know. 
 
