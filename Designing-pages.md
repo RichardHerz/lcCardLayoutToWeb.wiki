@@ -10,7 +10,7 @@ LiveCode is a desktop application, so card layouts designed in this project look
 
 First is that CSS pixels are different from physical pixels (LED elements in device screen). For example, an iPhone 5s screen is 640 physical pixels wide in normal orientation of the phone. However, at least in 2017, the Safari and Chrome browser viewports (what you actually see on the screen) are 980 CSS pixels wide. This project exports the size of elements in CSS pixels. 
 
-On a mobile browser at a zoom level of 100% (i.e., no zoom in or out), 980 CSS pixels cover a physically smaller space than 980 CSS pixels on a desktop browser. The size of an element on a desktop browser appears to the user to be larger than the size of the same element viewed by the user on a smaller mobile screen. 
+At a zoom level of 100% (i.e., no zoom in or out), 980 CSS pixels cover a physically smaller space in a mobile browser than 980 CSS pixels in a desktop browser. The size of an element on a mobile browser appears to the user to be smaller than the size of the same element viewed by the user on a larger desktop screen. 
 
 For simulation controls to be more easily manipulated on a mobile browser, controls should be made a larger size in this project than the default size of LiveCode controls on the desktop, even though mobile browser views can be zoomed. 
 
