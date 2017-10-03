@@ -1,5 +1,3 @@
-Here are some things to think about
-
 **Embedded Simulations vs. Full Pages** 
 
 This project can be used to design simulations which will be embedded in web pages or to design full web pages. Embedded simulations is the primary use. In an embedded simulation, all elements should be contained inside of an outer group, which I refer to in my work as a simulation frame, and which will be exported as an html div element. In the CSS file, the CSS position property for this div element should be changed from absolute to relative.
