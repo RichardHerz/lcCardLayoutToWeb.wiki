@@ -12,6 +12,8 @@ At a zoom level of 100% (i.e., no zoom in or out), 980 CSS pixels cover a physic
 
 For simulation controls to be more easily manipulated on a mobile browser, controls should be made a larger size in this project than the default size of LiveCode controls on the desktop, even though mobile browser views can be zoomed. 
 
+_**Also**_ read the wiki page "Responsive design."
+
 **Fields**
 
 Text in LiveCard fields will show only within the boundaries (rect) of the field. In contrast, text will overflow the boundaries of HTML fields in web pages. 
