@@ -1,0 +1,1 @@
+The files css-processor-stack.livecode and css-processor-script.livecodescript can be used to process CSS files in order to scale a card layout to other widths and (in the future) other heights.
