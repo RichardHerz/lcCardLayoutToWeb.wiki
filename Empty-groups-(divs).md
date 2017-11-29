@@ -1,4 +1,4 @@
-Below are ways to add an empty group to the LiveCode card layout. These may be used for plotting or other future uses.
+Below are ways to add an empty group to the LiveCode card layout. These may be used for plotting or other uses.
 
 BEST WAY: Add one button the size of the group and add the word "lcCardLayoutToWeb" to the button name, then select and group the button and name the group. When saved to web, the button will not appear in the output.
 
