@@ -18,6 +18,6 @@ The specific location of comments will not be preserved but the collected commen
 
 **Javascript** 
 
-Other than calls to functions in control tags, Javascript code should appear only .js files linked to the HTML file in the HTML file header. Calls to functions added to tags of controls will be preserved on import and export. In the LC card, these calls are preserved in a custom property of the corresponding LC control.
+Other than calls to functions in control tags, Javascript code should appear only in .JS files linked to the HTML file in the HTML file header. Calls to functions added to tags of controls will be preserved on import and export. In the LC card, these calls are preserved in a custom property of the corresponding LC control.
 
 
