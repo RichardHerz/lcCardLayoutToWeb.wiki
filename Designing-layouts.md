@@ -24,7 +24,9 @@ The showFocusBorder of LiveCode fields is turned off automatically by the script
 
 **Locked Fields**
 
-Locked fields will become paragraph (p) tags when exported to the web page. When you add these fields to the LiveCode card, in most cases you will want to **UNcheck** showBorder and showFocusBorder properties. When you mouse over these fields during development, their borders will automatically show while the mouse is within their rect.
+Locked fields will become paragraph (p) tags when exported to the web page. When you add these fields to the LiveCode card, in most cases you will want to **UNcheck** showBorder and showFocusBorder properties. When you mouse over these fields during development, their borders will automatically show while the mouse is within their rect. 
+
+The HTML code for links or (a) tags should appear in the LC htmlText property of an LC field but may only be visible as colored text in the visible, formatted text of the field in the card, and the color may be different than link text color in a browser.
 
 **Unlocked Fields**
 
