@@ -7,7 +7,7 @@ The following LiveCode controls are currently handled on export:
 * images (img)
 * scrollbars
 
-Other controls such as graphics are not handled except by a comment **UNKNOWN CONTROL** with the LC reference in the HTML file.
+Other controls such as graphics are not handled except by a comment UNKNOWN CONTROL including the LC reference in the HTML file.
 
 **Embedded Simulations vs. Full Pages** 
 
