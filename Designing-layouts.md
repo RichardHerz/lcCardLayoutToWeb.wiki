@@ -1,3 +1,14 @@
+**Controls handled**
+
+The following LiveCode controls are currently handled on export: 
+* groups
+* buttons: standard, radio, checkbox, menu
+* fields: locked and unlocked
+* images (img)
+* scrollbars
+
+Other controls such as graphics are not handled except by a comment **UNKNOWN CONTROL** with the LC reference in the HTML file.
+
 **Embedded Simulations vs. Full Pages** 
 
 This project can be used to design simulations which will be embedded in web pages or to design full web pages. Embedded simulations is the primary use. In an embedded simulation, all elements should be contained inside of an outer group, which I refer to in my work as a simulation frame, and which will be exported as an html div element. In the CSS file, the CSS position property for this div element should be changed from absolute to relative.
