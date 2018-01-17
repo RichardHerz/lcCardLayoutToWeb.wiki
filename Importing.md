@@ -10,7 +10,7 @@ When you click the import button, you will be asked to select one HTML file and 
 
 **LIMITATIONS**
 
-* HTML attributes - you must use quotes (attrib="400") and not apostrophes (attrib='400') nor neither (attrib=400) nor spaces (attrib = "400") for import by this project - see function fGetHtmlAttribute in IMPORT script stack
+* HTML attributes - when editing an HTML file for later import, you must use quotes (attrib="400") and not apostrophes (attrib='400') nor neither (attrib=400) nor spaces (attrib = "400") for import by this project - see function fGetHtmlAttribute in IMPORT script stack
 
 * HTML events - not all HTML events are handled on import. See the Events page for the current list. This list can be extended by editing the list of events handled in the IMPORT script.
 
