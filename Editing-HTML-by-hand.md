@@ -1,3 +1,5 @@
+Also see the wiki page here on "Importing."  
+
 If you create or edit an HTML file "by hand" then there are some things to be aware of if you import the file into this project. 
 
 **New controls added in HTML**
