@@ -22,4 +22,6 @@ The specific location of comments will not be preserved but the collected commen
 
 Other than calls to functions in control tags, Javascript code should appear only in .JS files linked to the HTML file in the HTML file header. Calls to functions added to tags of controls will be preserved on import and export. In the LC card, these calls are preserved in a custom property of the corresponding LC control.
 
+**HTML element attributes**
 
+When editing an HTML file for import, you must use quotes (attrib="400") and not apostrophes (attrib='400') nor neither (attrib=400) nor spaces (attrib = "400") for import by this project - see function fGetHtmlAttribute in IMPORT script stack 
