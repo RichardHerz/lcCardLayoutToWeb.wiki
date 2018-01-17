@@ -20,6 +20,3 @@ When you click the import button, you will be asked to select one HTML file and 
 
 * Images - for images, complete local file paths need to be supplied in LiveCode, whereas you will want to use a local file reference on a web server. Therefore, you will probably need to edit the image src attribute when moving files to and from the web server. 
 
-* HTML element attributes - xxx
-
-
