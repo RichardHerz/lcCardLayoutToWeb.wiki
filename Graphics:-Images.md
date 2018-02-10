@@ -10,4 +10,4 @@ One way to **animate** a static image is by placing another element over the sta
 var el = document.querySelector("#div_PLOTDIV_reactor_contents");
 el.style.backgroundColor = temperatureColor;
 ```
-See the wiki pages "Empty divs (groups)" and "Graphics: Plots" for an explanation of why the empty div has "PLOTDIV" in its ID.
+See the wiki pages "Empty groups (divs)" and "Graphics: Plots" for an explanation of why the empty div has "PLOTDIV" in its ID.
