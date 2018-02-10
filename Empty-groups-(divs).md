@@ -1,7 +1,3 @@
-Below are ways to add an empty group to the LiveCode card layout. These may be used for plotting or other uses.
+If you need to add an empty div in your HTML for use other than plots, then use the instructions on the wiki page Graphics: Plots. 
 
-BEST WAY: Add one button the size of the group and add the word "lcCardLayoutToWeb" to the button name, then select and group the button and name the group. When saved to web, the button will not appear in the output.
-
-ALTERNATIVE is to add two small buttons to fix two opposing corners of the group. Add the word "lcCardLayoutToWeb" to the button names.When saved to web, the buttons will not appear in the output.
-
-OLD WAY & WARNING: Lock location of EMPTY group or it will go to very small size when you stop editing. Empty group made by adding a button to the card, select it, group it, adjust size of group and lock the location. Then can delete the button to leave empty group.
+If you later add elements within this HTML div by hand that can be imported by this project, then remove the text "PLOTDIV" from the ID of that div in the HTML file before import back into the LiveCode stack. 
