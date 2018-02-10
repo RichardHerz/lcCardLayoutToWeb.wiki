@@ -1,4 +1,4 @@
-HTML canvas elements are used to draw graphic images using Javascript. 
+HTML canvas elements are used to draw bitmap graphic images using Javascript, and vector graphics mapped to bitmaps.
 
 In the LiveCode project, represent the area of a canvas element in this way:
 
