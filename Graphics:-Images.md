@@ -4,4 +4,9 @@ Do not import the image file into the LC stack. This link will be a full path re
 
 On subsequent import back into the LC stack, you may need to re-edit the image file reference. 
 
-To **animate** a static image, you can place another element over the static image and then animate that element using Javascript. For example, we place an empty div over the image of a reactor body, then change the color of the div using Javascript as the reactor temperature changes during the simulation. 
+One way to **animate** a static image is by placing another element over the static image and then animate that element using Javascript. For example, we place an empty div representing the reactor contents over the image of a reactor body. Then we change the color of the div using Javascript as the reactor temperature changes during the simulation. Here is the key code:
+
+```javascript
+var el = document.querySelector("#reactorContents");
+el.style.backgroundColor = temperatureColor;
+```
