@@ -7,3 +7,5 @@ In this LiveCode stack,
 * set the button name to the word "PLOTDIV" followed by a blank space and then the rest of the name
 
 This specially named button in the LC stack will get exported to be a div element in the HTML file. 
+
+Use the HTML ID of the plot div in your Javascript code that uses flot.js to generate the plot. 
