@@ -2,6 +2,14 @@ _**First**_, read the section "Mobile vs. Desktop Browser Views" on the wiki pag
 
 Responsive design means that you detect device sizes or orientations and change element properties to improve the user's experience.
 
+First you need to add a meta viewport line in the HTML file's head element:
+
+```html
+  <!-- THIS VIEWPORT LINE IN HTML HEAD IS KEY TO GETTING @MEDIA TO WORK ON PHONE -->
+  <!-- https://www.w3schools.com/html/html_responsive.asp -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+
 For responsive design, to change CSS properties of elements, add an @media section to the bottom of the CSS file. For example,
 
 
