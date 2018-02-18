@@ -15,7 +15,7 @@ This project can be used to design simulations which will be embedded in web pag
 
 **Mobile vs. Desktop Browser Views**
 
-Since the LiveCode IDE is a desktop app, pages designed with this project look good in a desktop browser. More work needs to be done to get pages to look optimal in mobile browsers. This topic deserves a page of its own. See the page **Responsive Design**.
+Since the LiveCode IDE is a desktop app, pages designed with this project look good in a desktop browser. The same pages can be viewed and used in mobile browsers, but more work needs to be done to get pages to look and work optimally in mobile browsers. This topic deserves a page of its own. See the page **Responsive Design**.
 
 **Fields**
 
