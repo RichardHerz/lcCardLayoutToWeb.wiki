@@ -15,15 +15,7 @@ This project can be used to design simulations which will be embedded in web pag
 
 **Mobile vs. Desktop Browser Views**
 
-LiveCode is a desktop application, so card layouts designed in this project look good in desktop web browsers. Mobile browsers are a different story. There are several factors that you need to know. 
-
-First is that CSS pixels are different from physical pixels (LED elements in device screen). For example, an iPhone 5s screen is 640 physical pixels wide in normal orientation of the phone. However, at least in 2017, the Safari and Chrome browser viewports (what you actually see on the screen) are 980 CSS pixels wide. This project exports the size of elements in CSS pixels. 
-
-At a zoom level of 100% (i.e., no zoom in or out), 980 CSS pixels cover a physically smaller space in a mobile browser than 980 CSS pixels in a desktop browser. The size of an element on a mobile browser appears to the user to be smaller than the size of the same element viewed by the user on a larger desktop screen. 
-
-For simulation controls to be more easily manipulated on a mobile browser, controls should be made a larger size in this project than the default size of LiveCode controls on the desktop, even though mobile browser views can be zoomed. 
-
-_**Also**_ read the wiki page "Responsive design," especially the lines about the meta viewport lines in the HTML head element. 
+Since the LiveCode IDE is a desktop app, pages designed with this project look good in a desktop browser. More work needs to be done to get pages to look optimal in mobile browsers. This topic deserves a page of its own. See the page **Responsive Design**.
 
 **Fields**
 
