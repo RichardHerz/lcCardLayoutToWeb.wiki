@@ -6,7 +6,7 @@ LiveCode is a desktop application, so card layouts designed in this project look
 
 There are two types of pixels: physical pixels and page layout pixels. 
 
-Everything you see on a screen is the result of a matrix (think table of rows and columns) of physical devices (table cells) - "physical pixels" - that pass or emit light of different colors and intensities. In most devices, each pixel will be one set of three LEDs: one blue, one red, one green). Different devices have different numbers of physical pixels. An iPhone 5s screen is 640 physical pixels wide by 1136 pixels high. An iPhone X is 1125x2436. An iPad Pro 12.9" is 2048x2732. My 13" Apple MacBook Pro (2011) is 1280x800. An Apple iMac Retina 5K 27" screen is 5120×2880. 
+Everything you see on a screen is the result of a matrix (think table of rows and columns) of physical devices or "physical pixels" (table cells) that pass or emit light of different colors and intensities. In most devices, each pixel will be one set of three RGB LEDs: one Red, one Blue, one Green). Different devices have different numbers of physical pixels. An iPhone 5s screen is 640 physical pixels wide by 1136 pixels high. An iPhone X is 1125x2436. An iPad Pro 12.9" is 2048x2732. My 13" Apple MacBook Pro (2011) is 1280x800. An Apple iMac Retina 5K 27" screen is 5120×2880. 
 
 We don't layout web pages by specifying page element sizes in physical pixels. Consider what would happen if we specified element sizes in physical pixels. A button that looks and works great on an iPhone 5s would be tiny and unusable on the iMac Retina 27". 
 
@@ -30,24 +30,27 @@ In both desktop and mobile browsers, after the page is laid out on initial loadi
 
 The mobile viewport size and initial zoom scale can be specified by attributes in the HTML "meta" tag. 
 
+With no viewport specification in the HTML file, a page of up to 980 page layout pixels wide will fit (can be viewed in its entire width without scrolling) on an iPhone screen. Unless elements such as buttons are specified with page layout pixels to be larger than the default LiveCode sizes in this project, they will appear to be very small and not easily usable without zooming on the iPhone screen. 
+
 **Viewport specification**
 
-First you need to add a meta viewport line in the HTML file's head element. For example,
+The mobile viewport size and initial zoom scale can be specified by attributes in the HTML "meta" tag in the HTML file's head element. For example,
 
 ```html
   <!-- THIS VIEWPORT LINE IN HTML HEAD IS KEY TO GETTING @MEDIA TO WORK ON PHONE -->
   <!-- https://www.w3schools.com/html/html_responsive.asp -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ```
+**Change page layout for mobile** 
 
 For responsive design, to change CSS properties of elements, add an @media section to the bottom of the CSS file. For example,
-
 
 ```css
 @media (orientation: portrait) {
   #div_simulation_3_frame {
   width: 620px;
   height: 940px;
+  }
 }
 ```
 
