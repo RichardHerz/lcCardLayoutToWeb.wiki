@@ -6,9 +6,9 @@ LiveCode is a desktop application, so card layouts designed in this project look
 
 There are two types of pixels: physical pixels and page layout pixels. 
 
-Everything you see on a screen is the result of a matrix (think table of rows and columns) of physical devices - physical pixels - that pass or emit light of different colors and intensities. In most devices, each pixel will be one set of three LEDs, one blue, one red, one green). Different devices have different numbers of physical pixels. An iPhone 5s is 640 physical pixels wide by 1136 pixels high. An iPhone X is 1125x2436. An iPad Pro 12.9" is 2048x2732. My 13" Apple MacBook Pro (2011) is 1280x800. An Apple iMac Retina 5K 27" is 5120×2880. 
+Everything you see on a screen is the result of a matrix (think table of rows and columns) of physical devices - physical pixels - that pass or emit light of different colors and intensities. In most devices, each pixel will be one set of three LEDs: one blue, one red, one green). Different devices have different numbers of physical pixels. An iPhone 5s is 640 physical pixels wide by 1136 pixels high. An iPhone X is 1125x2436. An iPad Pro 12.9" is 2048x2732. My 13" Apple MacBook Pro (2011) is 1280x800. An Apple iMac Retina 5K 27" is 5120×2880. 
 
-We don't layout web pages by specifying page element sizes in physical pixels. Consider what would happen if we used specified element sizes in physical pixels. A button that looks and works great on an iPhone 5s would be tiny and unusable on the iMac Retina 27". 
+We don't layout web pages by specifying page element sizes in physical pixels. Consider what would happen if we specified element sizes in physical pixels. A button that looks and works great on an iPhone 5s would be tiny and unusable on the iMac Retina 27". 
 
 Instead, we specify page element sizes in page layout pixels. These are the pixel sizes specified in HTML and CSS files. 
 
