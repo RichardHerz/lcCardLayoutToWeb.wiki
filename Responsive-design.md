@@ -26,9 +26,9 @@ For simple web pages, e.g., those composed of simple text paragraphs, the mobile
 
 For more complex web pages laid out with CSS, the viewport (web page size) may be larger or smaller than the mobile screen size. In that case, for large web pages, the viewport (web page) can be moved under the visible screen with finger swipes.  
 
-In both desktop and mobile browsers, after the page is laid out on initial loading, the view can be zoomed in or out by the user.
+In both desktop and mobile browsers, after the page is laid out on initial loading, the "scale" of the view can be zoomed in or out by the user.
 
-The mobile viewport size can be specified by attributes in the HTML "meta" tag. 
+The mobile viewport size and initial zoom scale can be specified by attributes in the HTML "meta" tag. 
 
 **Viewport specification**
 
