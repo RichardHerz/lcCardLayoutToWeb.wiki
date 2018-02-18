@@ -1,6 +1,6 @@
 Responsive design means that you detect device sizes and orientations and change element properties to improve the user's experience on their current device.
 
-LiveCode is a desktop application, so card layouts designed in this project look good in desktop web browsers. Mobile browsers are a different story. There are several factors that you need to know. 
+LiveCode is a desktop application, so card layouts designed in this project look and work well in desktop web browsers. Page layout in mobile browsers is more complex. There are several factors that you need to know. 
 
 **Pixels** 
 
@@ -10,7 +10,7 @@ Everything you see on a screen is the result of a matrix (think table of rows an
 
 We don't layout web pages by specifying page element sizes in physical pixels. Consider what would happen if we used specified element sizes in physical pixels. A button that looks and works great on an iPhone 5s would be tiny and unusable on the iMac Retina 27". 
 
-Instead, we specify page element sizes in page layout pixels, or what I will call CSS pixels for short.  
+Instead, we specify page element sizes in page layout pixels. These are the pixel sizes specified in HTML and CSS files.  
 
 **Viewport**
 
