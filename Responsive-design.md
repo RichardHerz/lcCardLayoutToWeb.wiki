@@ -10,7 +10,9 @@ Everything you see on a screen is the result of a matrix (think table of rows an
 
 We don't layout web pages by specifying page element sizes in physical pixels. Consider what would happen if we used specified element sizes in physical pixels. A button that looks and works great on an iPhone 5s would be tiny and unusable on the iMac Retina 27". 
 
-Instead, we specify page element sizes in page layout pixels. These are the pixel sizes specified in HTML and CSS files.  
+Instead, we specify page element sizes in page layout pixels. These are the pixel sizes specified in HTML and CSS files. 
+
+An element which is specified to be 80x40 page layout pixels in size will be displayed using a varying number of physical pixels depending on the device, "viewport" size and zoom level. 
 
 **Viewport**
 
