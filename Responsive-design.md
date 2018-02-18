@@ -1,6 +1,32 @@
-_**First**_, read the section "Mobile vs. Desktop Browser Views" on the wiki page "Designing layouts." 
+Responsive design means that you detect device sizes and orientations and change element properties to improve the user's experience on their current device.
 
-Responsive design means that you detect device sizes or orientations and change element properties to improve the user's experience.
+LiveCode is a desktop application, so card layouts designed in this project look good in desktop web browsers. Mobile browsers are a different story. There are several factors that you need to know. 
+
+**Pixels** 
+
+There are two types of pixels: physical pixels and page layout pixels. 
+
+Everything you see on a screen is the result of a matrix (think table of rows and columns) of physical devices - physical pixels - that pass or emit light of different colors and intensities. In most devices, each pixel will be one set of three LEDs, one blue, one red, one green). Different devices have different numbers of physical pixels. An iPhone 5s is 640 physical pixels wide by 1136 pixels high. An iPhone X is 1125x2436. An iPad Pro 12.9" is 2048x2732. My 13" Apple MacBook Pro (2011) is 1280x800. An Apple iMac Retina 5K 27" is 5120×2880. 
+
+We don't layout web pages by specifying page element sizes in physical pixels. Consider what would happen if we used specified element sizes in physical pixels. A button that looks and works great on an iPhone 5s would be tiny and unusable on the iMac Retina 27". 
+
+Instead, we specify page element sizes in page layout pixels, or what I will call CSS pixels for short.  
+
+**Viewport**
+
+To keep you on your toes, the term "viewport" has different meanings for desktop and mobile browsers.
+
+A desktop browser's viewport is the browser window's current size on the screen (net area for viewing a web page, not the total browser app window). So the desktop viewport is the area that the user currently views, which can be resized by resizing the browser app's window. If a web page can't be seen entirely at the current viewport size, scroll bars can be used to move the web page under the viewport (browser window size). 
+
+A mobile browser's viewport is the area occupied by the web page. The viewport may be larger or smaller than the area visible on the mobile browser's screen. 
+
+For simple web pages, e.g., those composed of simple text paragraphs, the mobile browser formats the web page such that the viewport width (web page width) matches the screen width. Vertical scrolling can be used to see the rest of large pages. 
+
+For more complex web pages laid out with CSS, the viewport (web page size) may be larger or smaller than the mobile screen size. In that case, for large web pages, the viewport (web page) can be moved under the visible screen with finger swipes.  
+
+In both desktop and mobile browsers, after the page is laid out on initial loading, the view can be zoomed in or out by the user.
+
+First is that CSS pixels are different from physical pixels (LED elements in device screen). For example, an iPhone 5s screen is 640 physical pixels wide in normal orientation of the phone. However, at least in 2017, the Safari and Chrome browser viewports (what you actually see on the screen) are 980 CSS pixels wide. This project exports the size of elements in CSS pixels. 
 
 First you need to add a meta viewport line in the HTML file's head element:
 
