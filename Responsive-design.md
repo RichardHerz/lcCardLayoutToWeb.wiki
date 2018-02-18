@@ -28,9 +28,11 @@ For more complex web pages laid out with CSS, the viewport (web page size) may b
 
 In both desktop and mobile browsers, after the page is laid out on initial loading, the view can be zoomed in or out by the user.
 
-First is that CSS pixels are different from physical pixels (LED elements in device screen). For example, an iPhone 5s screen is 640 physical pixels wide in normal orientation of the phone. However, at least in 2017, the Safari and Chrome browser viewports (what you actually see on the screen) are 980 CSS pixels wide. This project exports the size of elements in CSS pixels. 
+The mobile viewport size can be specified by attributes in the HTML "meta" tag. 
 
-First you need to add a meta viewport line in the HTML file's head element:
+**Viewport specification**
+
+First you need to add a meta viewport line in the HTML file's head element. For example,
 
 ```html
   <!-- THIS VIEWPORT LINE IN HTML HEAD IS KEY TO GETTING @MEDIA TO WORK ON PHONE -->
@@ -53,5 +55,5 @@ Place controls that you want to move upon browser changes into groups. Make a co
 
 Another method is to copy the original LC card to a new LC card and move the divs in the new card. The output from the new card will be exported to a new folder, and will have only the changes. These changes should be added to the @media section of the original page.
 
-I added light blue vertical lines at CSS pixels 640px and 980px as layout guides. 
+I added light blue vertical lines at page layout (CSS) pixels 640px and 980px as layout guides. 
 
