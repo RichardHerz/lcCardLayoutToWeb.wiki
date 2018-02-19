@@ -84,6 +84,9 @@ For example, consider a web page with two divs (two LC groups): reactor and cont
   }
 }
 ```
+If the meta tag for viewport specifies an initial scale of 0.5, the initial viewport width on an iPhone 5s will be 640 CSS pixels. In normal portrait orientation of the phone, the divs will be controller div will be located under the reactor div. When rotated into landscape orientation, the viewport width will be 1136 (twice the portrait height of 568) and the controller div will be located to the right of the reactor div. 
+
+**Determining responsive layout changes** 
 
 Using this project, there are a couple methods of determining the left and top placement of divs on rearrangement. In both methods, place controls that you want to move upon browser changes into LC groups. 
 
