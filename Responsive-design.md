@@ -18,7 +18,7 @@ An element which is specified to be 80x40 page layout pixels in size will be dis
 
 The viewport of a browser can be thought of as the port or window through which you view the web page, or view part of a web page that is too large to be viewed in its entirety at any one time. For large pages that can not be seen in their entirety through the viewport, scrolling is used to view other parts of the page.
 
-The size of the viewport is measured in terms of the size of web page you can view in page layout (CSS) pixels. 
+The size of the viewport is the size of the portion of a large web page you can view on one time, as measured in in page layout (CSS) pixels. 
 
 For browsers on **mobile devices**, the size of the viewport is a function of:
 
@@ -31,7 +31,7 @@ A browser display scale of 0.5 allows you to view four times as much of a large 
 
 The initial display scale for a mobile device can be specified by attributes in the HTML "meta" tag. After initial page loading, the display scale (zoom) can be changed by the user. 
 
-If no initial display scale is specified for a mobile device, the browser will change the initial display scale up to a limit in order to attempt to display as much of the web page as possible. With no mobile viewport specification, on an iPhone 5s for example, a page of up to 980 CSS pixels wide will fit (can be viewed in its entire width without scrolling), which is a viewport width of 980 CSS pixels. That is a display scale of 0.327 = 320/980. Under those conditions, unless elements such as buttons are specified with page layout pixels to be larger than the default LiveCode sizes in this project, they will appear to be very small and not easily usable without zooming in (increasing the display scale) on the iPhone screen.  
+If no initial display scale is specified for a mobile device, the mobile browser will change the initial display scale up to a limit in order to attempt to display as much of the web page as possible. With no mobile viewport specification, on an iPhone 5s for example, a page of up to 980 CSS pixels wide will fit (can be viewed in its entire width without scrolling), which is a viewport width of 980 CSS pixels. That is a display scale of 0.327 = 320/980. Under those conditions, unless elements such as buttons are specified with page layout pixels to be larger than the default LiveCode sizes in this project, they will appear to be very small and not easily usable without zooming in (increasing the display scale) on the iPhone screen.  
 
 A design goal is to make the entire content width of the web page to be completely in view on initial page loading. This can be done in several ways, such as specifying an initial scale other than 1.0 or, preferably, by specifying the width of page elements as percentages.
 
