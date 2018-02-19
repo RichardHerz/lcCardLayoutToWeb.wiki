@@ -6,7 +6,7 @@ LiveCode is a desktop application, so card layouts designed in this project look
 
 There are two types of pixels: physical pixels and page layout pixels. 
 
-Everything you see on a screen is the result of a matrix (think table of rows and columns) of physical devices or "physical pixels" (table cells) that pass or emit light of different colors and intensities. In most devices, each pixel will be one set of three RGB LEDs: one Red, one Blue, one Green). Different devices have different numbers of physical pixels. An iPhone 5s screen is 640 physical pixels wide by 1136 pixels high. An iPhone X is 1125x2436. An iPad Pro 12.9" is 2048x2732. My 13" Apple MacBook Pro (2011) is 1280x800. An Apple iMac Retina 5K 27" screen is 5120×2880. 
+Everything you see on a screen is the result of a matrix (think table of rows and columns) of physical devices or "physical pixels" (table cells) that pass or emit light of different colors and intensities. In most devices, each physical pixel will be one set of three RGB LEDs: one Red, one Blue, one Green). Different devices have different numbers of physical pixels. An iPhone 5s screen is 640 physical pixels wide by 1136 pixels high. An iPhone X is 1125x2436. An iPad Pro 12.9" is 2048x2732. My 13" Apple MacBook Pro (2011) is 1280x800. An Apple iMac Retina 5K 27" screen is 5120×2880. 
 
 We don't layout web pages by specifying page element sizes in physical pixels. Consider what would happen if we specified element sizes in physical pixels. A button that looks and works great on an iPhone 5s would be tiny and unusable on the iMac Retina 27". 
 
@@ -30,7 +30,7 @@ In both desktop and mobile browsers, after the page is laid out on initial loadi
 
 The mobile viewport size and initial zoom scale can be specified by attributes in the HTML "meta" tag. 
 
-With no viewport specification in the HTML file, a page of up to 980 page layout pixels wide will fit (can be viewed in its entire width without scrolling) on an iPhone screen. Unless elements such as buttons are specified with page layout pixels to be larger than the default LiveCode sizes in this project, they will appear to be very small and not easily usable without zooming on the iPhone screen. 
+With no viewport specification, a page of up to 980 page layout pixels wide will fit (can be viewed in its entire width without scrolling) on an iPhone screen. Unless elements such as buttons are specified with page layout pixels to be larger than the default LiveCode sizes in this project, they will appear to be very small and not easily usable without zooming on the iPhone screen. 
 
 **Viewport specification**
 
@@ -41,20 +41,51 @@ The mobile viewport size and initial zoom scale can be specified by attributes i
   <!-- https://www.w3schools.com/html/html_responsive.asp -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ```
+Once you have put a meta tag similar to this in the HTML file head element, then you can change the page layout for different devices. That is, @media sections in the CSS file will be recognized. 
+
 **Change page layout for mobile** 
 
-For responsive design, to change CSS properties of elements, add an @media section to the bottom of the CSS file. For example,
+An @media section (rule, query) in the CSS file can be used to detect different device sizes and take action when a device size is detected. 
+
+In order for @media sections in CSS files to be recognized, you need to have added the viewport meta tag in the HTML file head.
+
+For responsive design, to change CSS properties of elements for different screen sizes, add an @media section to the bottom of the CSS file.
+
+For example, consider a web page with two divs (two LC groups): reactor and controller. The main section of the CSS file places them side by side on desktop viewports and mobile screens of 641 pixels in width and larger. The @media section moves the controller div under the reactor div on desktop viewports and mobile screens of 640 pixels in width and smaller.
 
 ```css
-@media (orientation: portrait) {
-  #div_simulation_3_frame {
-  width: 620px;
-  height: 940px;
+/* main section of CSS file */
+
+#div_reactor {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 200px;
+  height: 200px;
+}
+
+#div_controller {
+  position: absolute;
+  top: 20px;
+  left: 300px;
+  width: 200px;
+  height: 200px;
+}
+
+/* rest of main section */ 
+
+/* @media section of CSS file */
+
+@media(max-width: 640px) {
+  /* change the following when the screen width is <= 640px */
+  #div_controller {
+    top: 300px;
+    left: 20px;
   }
 }
 ```
 
-Place controls that you want to move upon browser changes into groups. Make a copy of the original web output, move the groups in the LC card, make new output to get the new left,top locations of the moved divs, then add an @media section to the original css file with the new div locations.
+Place controls that you want to move upon browser changes into LC groups. Make a copy of the original web output, move the groups in the LC card, make new output to get the new left,top locations of the moved divs, then add an @media section to the original css file with the new div locations.
 
 Another method is to copy the original LC card to a new LC card and move the divs in the new card. The output from the new card will be exported to a new folder, and will have only the changes. These changes should be added to the @media section of the original page.
 
