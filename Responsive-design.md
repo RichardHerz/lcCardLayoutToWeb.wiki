@@ -45,11 +45,9 @@ Once you have put a meta tag similar to this in the HTML file head element, then
 
 **Change page layout for mobile** 
 
-An @media section (rule, query) in the CSS file can be used to detect different device sizes and take action when a device size is detected. 
+An @media section (rule, query) in the CSS file can be used to detect different device sizes and take action when a device size is detected. This is responsive design.
 
 In order for @media sections in CSS files to be recognized, you need to have added the viewport meta tag in the HTML file head.
-
-For responsive design, to change CSS properties of elements for different screen sizes, add an @media section to the bottom of the CSS file.
 
 For example, consider a web page with two divs (two LC groups): reactor and controller. The main section of the CSS file places them side by side on desktop viewports and mobile screens of 641 pixels in width and larger. The @media section moves the controller div under the reactor div on desktop viewports and mobile screens of 640 pixels in width and smaller.
 
@@ -90,4 +88,3 @@ Place controls that you want to move upon browser changes into LC groups. Make a
 Another method is to copy the original LC card to a new LC card and move the divs in the new card. The output from the new card will be exported to a new folder, and will have only the changes. These changes should be added to the @media section of the original page.
 
 I added light blue vertical lines at page layout (CSS) pixels 640px and 980px as layout guides. 
-
