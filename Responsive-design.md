@@ -20,7 +20,7 @@ To keep you on your toes, the term "viewport" has different meanings for desktop
 
 A desktop browser's viewport is the browser window's current size on the screen (net area for viewing a web page, not the total browser app window). So the desktop viewport is the area that the user currently views, which can be resized by resizing the browser app's window. If a web page can't be seen entirely at the current viewport size, scroll bars can be used to move the web page under the viewport (browser window size). 
 
-A mobile browser's viewport is the area occupied by the web page. The viewport may be larger or smaller than the area visible on the mobile browser's screen. 
+A mobile browser's viewport is the area occupied by the web page as formatted by CSS specifications. The viewport may be larger or smaller than the area visible on the mobile browser's screen. 
 
 For simple web pages, e.g., those composed of simple text paragraphs, the mobile browser formats the web page such that the viewport width (web page width) matches the screen width. Vertical scrolling can be used to see the rest of large pages. 
 
