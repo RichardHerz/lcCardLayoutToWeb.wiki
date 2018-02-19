@@ -22,7 +22,7 @@ The size of the viewport is measured in terms of the size of web page you can vi
 
 For browsers on **mobile devices**, the size of the viewport is a function of:
 
-* the size of the mobile device screen, which is a function of the screen dimensions in physical pixels and the number of physical pixels allotted to a CSS pixel at scale 1.0, and
+* the size of the mobile device screen, which is a function of the screen dimensions in physical pixels and the number of physical pixels allotted to a CSS pixel at display scale = 1.0, and
 * the display scale or zoom level.
 
 For browsers on **desktop devices**, the size of the viewport is a function of the two factors listed above for a mobile device **AND** is a function of the size of the browser window (net area for viewing a web page, not the total browser app window), which can be shrunk smaller than full screen.
@@ -85,8 +85,10 @@ For example, consider a web page with two divs (two LC groups): reactor and cont
 }
 ```
 
-Place controls that you want to move upon browser changes into LC groups. Make a copy of the original web output, move the groups in the LC card, make new output to get the new left,top locations of the moved divs, then add an @media section to the original css file with the new div locations.
+Using this project, there are a couple methods of determining the left and top placement of divs on rearrangement. In both methods, place controls that you want to move upon browser changes into LC groups. 
 
-Another method is to copy the original LC card to a new LC card and move the divs in the new card. The output from the new card will be exported to a new folder, and will have only the changes. These changes should be added to the @media section of the original page.
+One method is to make a copy of the original exported web output, move the groups in the LC card, then export new output to get the new left,top locations of the moved divs, then add an @media section to the original css file with the new div locations.
+
+Another method is to copy the original LC card to a new LC card and move the divs in the new card. The output from the new card will be exported to a new folder, and will have the changes. These changes should be added to the @media section of the original page.
 
 I added light blue vertical lines at page layout (CSS) pixels 640px and 980px as layout guides. 
