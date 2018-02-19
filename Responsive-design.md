@@ -12,9 +12,22 @@ We don't layout web pages by specifying page element sizes in physical pixels. C
 
 Instead, we specify page element sizes in page layout pixels. These are the pixel sizes specified in HTML and CSS files. 
 
-An element which is specified to be 80x40 page layout pixels in size will be displayed using a varying number of physical pixels depending on the device, "viewport" size and zoom level. 
+An element which is specified to be 80x40 page layout pixels in size will be displayed using a varying number of physical pixels depending on the device, "viewport" size and zoom level. At a scale or zoom level of 1.0, an iPhone 5s screen, which is 640 physical pixels wide, displays 320 page layout pixels wide, with two physical pixels displaying one page layout pixel. 
 
 **Viewport**
+
+The viewport of a browser can be thought of as the port or porthole through which you view the web page, or view part of a web page that is too large to be viewed in its entirety at any one time. 
+
+The size of the viewport is measured in terms of the size of web page you can view in page layout (CSS) pixels. 
+
+For browsers on **mobile devices**, the size of the viewport is a function of:
+
+* the size of the mobile device screen, which is a function of the screen dimensions in physical pixels and the number of physical pixels allotted to a CSS pixel at scale 1.0, and
+* the display scale (zoom level).
+
+For browsers on **desktop devices**, the size of the viewport is a function of the two factors listed above for a mobile device **AND** is a function of the size of the browser window, which can be shrunk smaller than full screen. 
+
+Even though your screen has a fixed physical size, the size of the viewport can be changed by changing the scale (zoom) of the browser. A browser display scale of 0.5 allows you to view four times as much of a large web page as a scale of 1.0.
 
 To keep you on your toes, the term "viewport" has different meanings for desktop and mobile browsers.
 
