@@ -16,7 +16,7 @@ An element which is specified to be 80x40 page layout pixels in size will be dis
 
 **Viewport**
 
-The viewport of a browser can be thought of as the port or porthole through which you view the web page, or view part of a web page that is too large to be viewed in its entirety at any one time. For large pages that can not be seen in their entirety through the viewport, scrolling is used to view other parts of the page.
+The viewport of a browser can be thought of as the port or window through which you view the web page, or view part of a web page that is too large to be viewed in its entirety at any one time. For large pages that can not be seen in their entirety through the viewport, scrolling is used to view other parts of the page.
 
 The size of the viewport is measured in terms of the size of web page you can view in page layout (CSS) pixels. 
 
