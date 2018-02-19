@@ -4,7 +4,7 @@ LiveCode is a desktop application, so card layouts designed in this project look
 
 **Pixels** 
 
-There are two types of pixels: physical pixels and page layout pixels. 
+There are two types of pixels: physical pixels and page layout pixels (CSS pixels). 
 
 Everything you see on a screen is the result of a matrix (think table of rows and columns) of physical devices or "physical pixels" (table cells) that pass or emit light of different colors and intensities. In most devices, each physical pixel will be one set of three RGB LEDs: one Red, one Blue, one Green). Different devices have different numbers of physical pixels. An iPhone 5s screen is 640 physical pixels wide by 1136 pixels high. An iPhone X is 1125x2436. An iPad Pro 12.9" is 2048x2732. My 13" Apple MacBook Pro (2011) is 1280x800. An Apple iMac Retina 5K 27" screen is 5120×2880. 
 
