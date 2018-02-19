@@ -30,7 +30,7 @@ In both desktop and mobile browsers, after the page is laid out on initial loadi
 
 The mobile viewport size and initial zoom scale can be specified by attributes in the HTML "meta" tag. 
 
-With no viewport specification, a page of up to 980 page layout pixels wide will fit (can be viewed in its entire width without scrolling) on an iPhone screen. Unless elements such as buttons are specified with page layout pixels to be larger than the default LiveCode sizes in this project, they will appear to be very small and not easily usable without zooming on the iPhone screen. 
+With no viewport specification, a page of up to 980 page layout pixels wide will fit (can be viewed in its entire width without scrolling) on an iPhone screen. Under those conditions, unless elements such as buttons are specified with page layout pixels to be larger than the default LiveCode sizes in this project, they will appear to be very small and not easily usable without zooming on the iPhone screen. 
 
 **Viewport specification**
 
