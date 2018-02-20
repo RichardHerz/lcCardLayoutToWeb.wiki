@@ -97,4 +97,4 @@ One method is to make a copy of the original exported web output, move the group
 
 Another method is to copy the original LC card to a new LC card and move the divs in the new card. The output from the new card will be exported to a new folder, and will have the changes. These changes should be added to the @media section of the original page.
 
-I added light blue vertical lines at page layout (CSS) pixels 640px and 980px as layout guides. 
+I added light blue vertical lines at page layout (CSS) pixels of 320px, 640px and 980px as layout guides. 
