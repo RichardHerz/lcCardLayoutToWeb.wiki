@@ -16,9 +16,13 @@ An element which is specified to be 80x40 page layout pixels in size will be dis
 
 **Viewport**
 
-There can be considered to be two viewports: the layout viewport and the visual viewport. The layout viewport is a full web page as formatted by the browser, according to specifications in the HTML and CSS files. The visual viewport is the section of the full page (section of the layout viewport) that the user can see at any one time. 
+There can be considered to be two viewports: the layout viewport and the visual viewport. 
 
-Different sources on the web explain this differently, and not all use this differentiation in terms. Here are a couple good pages: [this has the differentiation in terms](https://quirksmode.org/mobile/viewports2.html), and [this doesn't but is a good source](http://www.dre.vanderbilt.edu/~schmidt/android/android-4.0/out/target/common/docs/doc-comment-check/guide/webapps/targeting.html).
+The layout viewport is a full web page as formatted by the browser, according to specifications in the HTML and CSS files and with no limitation on screen size. 
+
+The visual viewport is the section of the full page (section of the layout viewport) that the user can see at any one time, as limited by the screen size and other aspects discussed below.
+
+Different sources on the web explain this differently, and not all use this differentiation in terms. Here are a couple good pages: [this has the differentiation in terms](https://quirksmode.org/mobile/viewports2.html), and [this doesn't but is a good reference](http://www.dre.vanderbilt.edu/~schmidt/android/android-4.0/out/target/common/docs/doc-comment-check/guide/webapps/targeting.html).
 
 Below we use the term **viewport** to refer to the visual viewport, and **web page** to refer to the layout viewport.
 
