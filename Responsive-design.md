@@ -16,6 +16,8 @@ An element which is specified to be 80x40 page layout pixels in size will be dis
 
 **Viewport**
 
+There can be considered to be two viewports: the layout viewport and the visual viewport. Different sources on the web explain this differently, and not all use this differentiation in terms. A couple sources have good explanations: [https://quirksmode.org/mobile/viewports2.html](this) and [http://www.dre.vanderbilt.edu/~schmidt/android/android-4.0/out/target/common/docs/doc-comment-check/guide/webapps/targeting.html])that.
+
 The viewport of a browser can be thought of as the port or window through which you view the web page, or view part of a web page that is too large to be viewed in its entirety at any one time. For large pages that can not be seen in their entirety through the viewport, scrolling is used to view other parts of the page (moving the web page under the static viewport window).
 
 The size of the viewport is the size of the portion of a large web page you can view at one time, as measured in in page layout (CSS) pixels. 
