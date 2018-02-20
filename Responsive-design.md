@@ -18,7 +18,9 @@ An element which is specified to be 80x40 page layout pixels in size will be dis
 
 There can be considered to be two viewports: the layout viewport and the visual viewport. The layout viewport is a full web page as formatted by the browser, according to specifications in the HTML and CSS files. The visual viewport is the section of the full page (section of the layout viewport) that the user can see at any one time. 
 
-Different sources on the web explain this differently, and not all use this differentiation in terms. Here are a couple good pages: [has this differentiation in terms](https://quirksmode.org/mobile/viewports2.html) and [doesn't but a good source](http://www.dre.vanderbilt.edu/~schmidt/android/android-4.0/out/target/common/docs/doc-comment-check/guide/webapps/targeting.html).
+Different sources on the web explain this differently, and not all use this differentiation in terms. Here are a couple good pages: [this has this differentiation in terms](https://quirksmode.org/mobile/viewports2.html), and [this doesn't but is a good source](http://www.dre.vanderbilt.edu/~schmidt/android/android-4.0/out/target/common/docs/doc-comment-check/guide/webapps/targeting.html).
+
+Below we use the term *viewport* to refer to the visual viewport, and *web page* to refer to the layout viewport.
 
 The viewport of a browser can be thought of as the port or window through which you view the web page, or view part of a web page that is too large to be viewed in its entirety at any one time. For large pages that can not be seen in their entirety through the viewport, scrolling is used to view other parts of the page (moving the web page under the static viewport window).
 
@@ -31,7 +33,7 @@ For browsers on **mobile devices**, the size of the viewport is a function of:
 
 For browsers on **desktop devices**, the size of the viewport is a function of the two factors listed above for a mobile device **AND** is a function of the size of the browser window (net area for viewing a web page, not the total browser app window), which can be resized to be smaller than full screen.
 
-A browser display scale of 0.5 allows you to view four times as much of a large web page as you can with a scale of 1.0.
+A browser display scale of 0.5 (zoom out) allows you to view four times as much of a large web page as you can with a scale of 1.0. A display scale of 2.0 (zoom in) allows you to view one fourth as much of a large web page as you can with a scale of 1.0.
 
 The initial display scale for a mobile device can be specified by attributes in the HTML "meta" tag. After initial page loading, the display scale (zoom) can be changed by the user. 
 
