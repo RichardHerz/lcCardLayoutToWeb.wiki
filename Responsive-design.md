@@ -18,7 +18,7 @@ An element which is specified to be 80x40 page layout pixels in size will be dis
 
 There can be considered to be two viewports: the layout viewport and the visual viewport. 
 
-The layout viewport is a full web page as formatted by the browser, according to specifications in the HTML and CSS files and with no limitation on screen size. 
+The layout viewport is a full web page as formatted by the browser, according to specifications in the HTML and CSS files, and with no limitation on screen size. 
 
 The visual viewport is the section of the full page (section of the layout viewport) that the user can see at any one time, as limited by the screen size and other aspects discussed below.
 
