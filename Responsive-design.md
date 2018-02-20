@@ -89,6 +89,8 @@ If the meta tag for viewport specifies an initial scale of 0.5, the initial view
 
 An alternate strategy is to write the main CSS for a mobile device and then use, e.g., @media(min-width: 641px) to rearrange the layout for desktop browsers (note "min" vs. "max" and "641" vs. "640"). 
 
+There is much more that can be done with @media queries and other responsive design strategies. See resources on the web.
+
 **Determining responsive layout changes** 
 
 Using this project, there are a couple methods of determining the left and top placement of divs on rearrangement. In both methods, place controls that you want to move upon browser changes into LC groups. 
