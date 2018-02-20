@@ -37,7 +37,7 @@ A design goal is to make the entire content width of the web page to be complete
 
 **Viewport specification**
 
-The mobile viewport size and initial display scale can be specified by attributes in the HTML "meta" tag in the HTML file's head element. For example,
+The mobile viewport size and initial *mobile* display scale (no effect for desktop scale) can be specified by attributes in the HTML "meta" tag in the HTML file's head element. For example,
 
 ```html
   <!-- THIS VIEWPORT LINE IN HTML HEAD IS KEY TO GETTING CSS @MEDIA TO WORK ON PHONE -->
