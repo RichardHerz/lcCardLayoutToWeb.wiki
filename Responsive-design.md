@@ -84,7 +84,10 @@ For example, consider a web page with two divs (two LC groups): reactor and cont
   }
 }
 ```
-If the meta tag for viewport specifies an initial scale of 0.5, the initial viewport width on an iPhone 5s will be 640 CSS pixels (twice the normal width of 320 CSS pixels). In normal portrait orientation of the phone, the controller div will be located under the reactor div. When the phone is rotated into landscape orientation, the viewport width will be 1136 (twice the portrait height of 568) and the controller div will be located to the right of the reactor div. 
+
+If the meta tag for viewport specifies an initial scale of 0.5, the initial viewport width on an iPhone 5s will be 640 CSS pixels (twice the normal, scale 1 width of 320 CSS pixels). In normal portrait orientation of the phone, the controller div will be located under the reactor div. When the phone is rotated into landscape orientation, the viewport width will be 1136 (twice the portrait height of 568) and the controller div will be located to the right of the reactor div. 
+
+An alternate strategy is to write the main CSS for a mobile device and then use, e.g., @media(min-width: 641px) to rearrange the layout for desktop browsers (note "min" vs. "max" and "641" vs. "640"). 
 
 **Determining responsive layout changes** 
 
