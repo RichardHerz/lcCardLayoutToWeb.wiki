@@ -18,14 +18,14 @@ An element which is specified to be 80x40 page layout pixels in size will be dis
 
 The viewport of a browser can be thought of as the port or window through which you view the web page, or view part of a web page that is too large to be viewed in its entirety at any one time. For large pages that can not be seen in their entirety through the viewport, scrolling is used to view other parts of the page (moving the web page under the static viewport window).
 
-The size of the viewport is the size of the portion of a large web page you can view on one time, as measured in in page layout (CSS) pixels. 
+The size of the viewport is the size of the portion of a large web page you can view at one time, as measured in in page layout (CSS) pixels. 
 
 For browsers on **mobile devices**, the size of the viewport is a function of:
 
 * the size of the mobile device screen, which is a function of the screen dimensions in physical pixels and the number of physical pixels allotted to a CSS pixel at display scale = 1.0, and
 * the display scale or zoom level.
 
-For browsers on **desktop devices**, the size of the viewport is a function of the two factors listed above for a mobile device **AND** is a function of the size of the browser window (net area for viewing a web page, not the total browser app window), which can be shrunk smaller than full screen.
+For browsers on **desktop devices**, the size of the viewport is a function of the two factors listed above for a mobile device **AND** is a function of the size of the browser window (net area for viewing a web page, not the total browser app window), which can be resized to be smaller than full screen.
 
 A browser display scale of 0.5 allows you to view four times as much of a large web page as you can with a scale of 1.0.
 
