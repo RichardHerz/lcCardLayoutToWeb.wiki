@@ -19,7 +19,7 @@ sup {
 
 * on import, export, preserve GREEK DELTA
 
-* change border-style outset to dotted and add DodgerBlue 
+* change DIV border-style outset to dotted and add DodgerBlue 
 
 * add CSS in "load CSS style sheets for this lab"
 
