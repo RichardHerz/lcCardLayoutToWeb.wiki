@@ -11,7 +11,11 @@ Other controls such as graphics are not handled except by a comment UNKNOWN CONT
 
 **Embedded Simulations vs. Full Pages** 
 
-This project can be used to design simulations which will be embedded in web pages or to design full web pages. Embedded simulations is the primary use. In an embedded simulation, all elements should be contained inside of an outer group, which I refer to in my work as a simulation frame, and which will be exported as an html div element. In the CSS file, the CSS position property for this div element should be changed from absolute to relative.
+The purpose of this project is to design simulations which will be embedded in web pages. In an embedded simulation, all elements should be contained inside of an outer group, which I refer to in my work as a simulation frame, and which will be exported as an HTML div element. 
+
+An outer group named with the **special name** "simFrame" (div name div_simFrame) will the assigned the CSS position property "relative" on export. Other groups will be given the CSS position absolute on export. 
+
+The relative position of the outer div allows the simulation to float below text added at the top of the page after export from this project. We recommend that most explanatory text appear outside the simulation frame. 
 
 **Mobile vs. Desktop Browser Views**
 
@@ -43,9 +47,15 @@ Do not import the image file into the LC stack. This link will be a full path re
 
 On subsequent import, you may need to re-edit the image file reference.
 
+See the wiki page on Graphics: Images.
+
 **HTML canvas elements** 
 
-Represent HTML canvas elements with a button whose name starts with CANVAS. 
+Represent HTML canvas elements with a button whose name starts with CANVAS. See the wiki page on Graphics: Canvas-bitmap.
+
+**Plots**
+
+Represent HTML divisions for data plotting with the flot.js library with a button whose name starts with PLOTDIV. See the wiki page on Graphics: Plots. 
 
 **Links** 
 
