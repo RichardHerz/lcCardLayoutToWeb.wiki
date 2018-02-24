@@ -1,2 +1,2 @@
-* for card with outer group simFrame, change the meta viewport width from device width to simFrame div width plus two times the left setting of the simFrame group 
+* TO DO: detect LC tooltip and write CSS for HOVER on export? See wiki page Buttons: Standard. However, exporting the text of LC tooltips would require writing Javascript too?
 

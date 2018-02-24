@@ -1,4 +1,8 @@
-For standard buttons, consider using border-style: outset; in CSS and adding HOVER and ACTIVE commands, e.g., 
+For standard buttons, consider using border-style: outset; and adding HOVER and ACTIVE commands to the CSS file.
+
+With hover commands, the button will change as instructed when the mouse moves over the button. 
+
+With active commands, the button will change briefly as instructed when the button is clicked. For example,
 
 ```css
 #button_copyDataButton {
