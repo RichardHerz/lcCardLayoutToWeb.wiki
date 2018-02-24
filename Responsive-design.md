@@ -47,13 +47,15 @@ A design goal is to make the entire content width of the web page to be complete
 
 **Viewport specification**
 
-The mobile viewport size and initial *mobile* display scale (no effect for desktop scale) can be specified by attributes in the HTML "meta" tag in the HTML file's head element. For example,
+The *mobile* viewport size and initial *mobile* display scale (no effect for desktop scale) can be specified by attributes in the HTML "meta" tag in the HTML file's head element. For example,
 
 ```html
   <!-- THIS VIEWPORT LINE IN HTML HEAD IS KEY TO GETTING CSS @MEDIA TO WORK ON PHONE -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width">
 ```
 Once you have put a meta tag similar to this in the HTML file head element, you can change the page layout for different devices. That is, @media sections in the CSS file will be recognized. 
+
+We recommend that you group all simulation elements into one outer LC group named "simFrame". Then, on export, the content width will be set to the width of group simFrame PLUS two times the left property of group simFrame, with no initial scale setting. On a mobile device, the page will load and show the entire simulation. 
 
 **Change page layout for mobile** 
 
