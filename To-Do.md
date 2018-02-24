@@ -1,3 +1,2 @@
-* Handle HTML forms.
-* Consider adding "Designed with lcCardLayoutToWeb at github.com" to HTML at bottom of page so displays in browser. Also add notice to html and css files as comments. 
+* for card with outer group simFrame, change the meta viewport width from device width to simFrame div width plus two times the left setting of the simFrame group 
 
