@@ -52,7 +52,7 @@ The *mobile* viewport size and initial *mobile* display scale (no effect for des
 ```html
   <!-- A VIEWPORT META LINE IN HTML HEAD IS NECESSARY FOR CSS @MEDIA TO WORK-->
   <!-- ID used to modify with Javascript after initial loading - OR EDIT HERE -->
-  <meta id='meta-viewport' name="viewport" content="width=device-width">
+  <meta id='meta-viewport' name='viewport' content='width=device-width'>
 ```
 
 Once you have put a meta tag similar to this in the HTML file head element, you can change the page layout for different devices. That is, @media sections in the CSS file will be recognized. 
