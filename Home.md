@@ -12,4 +12,4 @@ Each LiveCode control is referenced in CSS by id only, thus cascading is limited
 
 My use of this project is to develop web apps that are interactive simulations of physical systems. Examples of web apps built with this project are posted at http://reactorlab.net/resources/web-app-experiments/ 
 
-The files css-processor-stack.livecode and css-processor-script.livecodescript can be used to process CSS files in order to scale a card layout to other widths and (in the future) other heights. 
+The css-processor stack can be used to process CSS files in order to scale a card layout to other widths.
