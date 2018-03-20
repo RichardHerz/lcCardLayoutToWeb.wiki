@@ -20,4 +20,4 @@ The minimum requirement for stack (1) is that it have the stack name "lcCardLayo
 
 For responsive design, include controls that you want to move upon screen-size changes into groups. Make a copy of the original web output, move the groups, make new output to get the new left,top locations of the moved divs, then add an @media section to the original css file with the new div locations.
 
-Another method is to clone the card and move the divs in the clone. However, when you clone a card, the control id numbers will differ between the clone copies. LiveCode control id's are unique within a stack. Therefore, you need to make sure the css id's in the @media section agree with the id's of those divs in the rest of the original css file.
+Another method is to clone the card and move the divs in the clone. This will work as long as you have given unique names to all controls and are not relying on the LC control id's to be unique, since the LC id's of cloned controls will differ from the LC id's of the original controls and you will get a completely different CSS file. 
