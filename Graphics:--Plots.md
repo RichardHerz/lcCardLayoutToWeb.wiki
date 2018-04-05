@@ -3,7 +3,7 @@ I have been using the flot.js library and Javascript to plot data in web pages. 
 In the LiveCode project, represent the area of the plot in this way:
 
 1. place a button on the card
-2. set the name of the button with the first word as PLOTDIV followed by a space and the rest of the name you desire to use
+2. set the name of the button with the first word as PLOTDIV followed by a space and the rest of the name you desire to use - PLOTDIV **must** be followed by at least one more word to be re-imported correctly
 3. set the style of the button to rectangle
 4. set the showBorder property of the button to true
 5. set the size and location of the button to represent the area of the plot
