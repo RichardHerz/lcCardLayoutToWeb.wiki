@@ -51,11 +51,11 @@ See the wiki page on Graphics: Images.
 
 **HTML canvas elements** 
 
-Represent HTML canvas elements with a button whose name starts with CANVAS. See the wiki page on Graphics: Canvas-bitmap.
+Represent HTML canvas elements with a button whose name starts with CANVAS followed by at least one more word. See the wiki page on Graphics: Canvas-bitmap.
 
 **Plots**
 
-Represent HTML divisions for data plotting with the flot.js library with a button whose name starts with PLOTDIV. See the wiki page on Graphics: Plots. 
+Represent HTML divisions for data plotting with the flot.js library with a button whose name starts with PLOTDIV followed by at least one more word. See the wiki page on Graphics: Plots. 
 
 **Links** 
 
