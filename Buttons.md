@@ -2,6 +2,10 @@
 
 In LiveCode, related radio buttons must be in the same group to coordinate their actions such that only one button in the group is highlighted at a time. In HTML, related radio buttons must have the same "name" attribute value in order to coordinate their action.
 
+In this project, place related radio buttons in a group and name the group. On export to HTML, the radio buttons will be placed in a div whose ID is the prefix "div_" followed by the name of the LC group with spaces replaced by underscores. 
+
+The "name" attribute of the radio buttons in the HTML file will be the prefix "radio_of_group_" followed by the name of the LC group with spaces replaced by underscores. 
+
 **Standard buttons** 
 
 For standard buttons, consider using border-style: outset; and adding HOVER and ACTIVE commands to the CSS file.
