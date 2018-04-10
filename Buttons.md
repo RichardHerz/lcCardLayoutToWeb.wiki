@@ -1,3 +1,9 @@
+**Radio buttons**
+
+In LiveCode, related radio buttons must be in the same group to coordinate their actions such that only one button in the group is highlighted at a time. In HTML, related radio buttons must have the same "name" attribute in order to coordinate their action.
+
+**Standard buttons** 
+
 For standard buttons, consider using border-style: outset; and adding HOVER and ACTIVE commands to the CSS file.
 
 With hover commands, the button will change as instructed when the mouse moves over the button. 
