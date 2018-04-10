@@ -1,6 +1,6 @@
 **Radio buttons**
 
-In LiveCode, related radio buttons must be in the same group to coordinate their actions such that only one button in the group is highlighted at a time. In HTML, related radio buttons must have the same "name" attribute in order to coordinate their action.
+In LiveCode, related radio buttons must be in the same group to coordinate their actions such that only one button in the group is highlighted at a time. In HTML, related radio buttons must have the same "name" attribute value in order to coordinate their action.
 
 **Standard buttons** 
 
