@@ -1,0 +1,1 @@
+Locked fields will be exported as paragraphs <p>
