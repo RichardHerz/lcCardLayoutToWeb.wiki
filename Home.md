@@ -4,7 +4,7 @@ Drag and drop web page design!
 
 This project is being built with LiveCode. Get it at LiveCode.com. You need to use the LiveCode IDE, version 8 or higher, in order to use this software.
 
-The instructions here assume that you know how to use the LiveCode IDE. There are resources on the web to help you learn the IDE, including at www.LiveCode.com. I cannot help you with questions about LiveCode except as they relate specifically to this project.
+The instructions here assume that you know how to use the LiveCode IDE. There are resources on the web to help you learn the IDE, including at LiveCode.com. I cannot help you with questions about LiveCode except as they relate specifically to this project.
 
 Each LiveCode control is referenced in CSS by id only, thus cascading is limited. LiveCode controls include groups, standard buttons, menu buttons, checkboxes, radio buttons, locked fields, unlocked fields, and sliders (range inputs). 
 
