@@ -1,4 +1,4 @@
-This project is being built with the free, open-source, Community Edition of LiveCode. Get it at www.LiveCode.org.
+This project is being built with LiveCode. Get it at LiveCode.com.
 
 You need to use the LiveCode IDE, version 8 or higher, in order to use this software.
 
@@ -20,4 +20,4 @@ The minimum requirement for stack (1) is that it have the stack name "lcCardLayo
 
 For responsive design, include controls that you want to move upon screen-size changes into groups. Make a copy of the original web output, move the groups, make new output to get the new left,top locations of the moved divs, then add an @media section to the original css file with the new div locations.
 
-Another method is to clone the card and move the divs in the clone. This will work as long as you have given unique names to all controls and are not relying on the LC control id's to be unique, since the LC id's of cloned controls will differ from the LC id's of the original controls and you will get a completely different CSS file. 
+Another method is to clone the card and move the divs in the clone. This will work as long as you have given unique names to all controls and are not relying on the LC control id's to be unique, since the LC id's of cloned controls will differ from the LC id's of the original controls and you will get a completely different CSS file.  
